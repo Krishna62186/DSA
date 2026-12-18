@@ -4,12 +4,12 @@ class Solution:
         right = len(s)-1
         while left < right:
             if not s[left].isalnum():
-                left+=1
+                left = left +1
             elif not s[right].isalnum():
-                right-=1
-            else :
+                right = right - 1
+            else:
                 if s[left].lower() != s[right].lower():
-                    return False  
-                left+=1
-                right-=1      
-        return True
+                    return False
+                left = left + 1
+                right = right -1
+        return True        
