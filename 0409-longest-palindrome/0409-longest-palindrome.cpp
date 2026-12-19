@@ -1,24 +1,23 @@
 class Solution {
 public:
     int longestPalindrome(string s) {
-        unordered_map<char, int> mp;
-         for (int i = 0; i < s.length(); i++) {
+        unordered_map<char , int>mp;
+        for(int i = 0; i<s.length(); i++){
             mp[s[i]]++;
         }
-        int ans = 0;
+        int longest = 0;
         bool odd = false;
-        for (auto it : mp) {
-            if (it.second % 2 == 0) {
-                ans += it.second;
-            } else {
-                ans += it.second - 1;
+        for(auto it:mp){
+            if(it.second %2==0){
+                longest += it.second;
+            }else{
+                longest += it.second -1;
                 odd = true;
             }
         }
-        if (odd) {
-            ans++;
+        if(odd == true){
+            longest ++;
         }
-
-        return ans;
+        return longest;
     }
 };
