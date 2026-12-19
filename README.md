@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Krishna62186/DSA/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Krishna62186/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Krishna62186/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0771-jewels-and-stones](https://github.com/Krishna62186/DSA/tree/master/0771-jewels-and-stones) |
 | [0859-buddy-strings](https://github.com/Krishna62186/DSA/tree/master/0859-buddy-strings) |
 | [0930-binary-subarrays-with-sum](https://github.com/Krishna62186/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Krishna62186/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Krishna62186/DSA/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Krishna62186/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Krishna62186/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0771-jewels-and-stones](https://github.com/Krishna62186/DSA/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Krishna62186/DSA/tree/master/0796-rotate-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/Krishna62186/DSA/tree/master/0821-shortest-distance-to-a-character) |
 | [0859-buddy-strings](https://github.com/Krishna62186/DSA/tree/master/0859-buddy-strings) |
