@@ -1,7 +1,7 @@
 class Solution:
     def checkIfPangram(self, sentence: str) -> bool:
-        st = set(sentence)
-        if len(st) == 26:
-            return True
-        else:
-            return False    
+        arr  = [False]*26
+        for i in sentence:
+            index = ord(i) - ord('a')
+            arr[index] = True
+        return all(arr)    
