@@ -4,6 +4,6 @@ class Solution:
         n = len(arr)
         remove = n//20
         total = 0
-        for i in range(remove , n-remove):
+        for i in range(remove  , n- remove):
             total += arr[i]
-        return total/(n-2*remove)    
+        return total / (n-2*remove)
