@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Krishna62186/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Krishna62186/DSA/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Krishna62186/DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Krishna62186/DSA/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Krishna62186/DSA/tree/master/3945-digit-frequency-score) |
 ## Array
 |  |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Krishna62186/DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/Krishna62186/DSA/tree/master/3794-reverse-string-prefix) |
 | [3813-vowel-consonant-score](https://github.com/Krishna62186/DSA/tree/master/3813-vowel-consonant-score) |
+| [3894-traffic-signal-color](https://github.com/Krishna62186/DSA/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Krishna62186/DSA/tree/master/3921-score-validator) |
 ## Counting
 |  |
@@ -744,6 +746,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2582-pass-the-pillow](https://github.com/Krishna62186/DSA/tree/master/2582-pass-the-pillow) |
 | [3498-reverse-degree-of-a-string](https://github.com/Krishna62186/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3813-vowel-consonant-score](https://github.com/Krishna62186/DSA/tree/master/3813-vowel-consonant-score) |
+| [3894-traffic-signal-color](https://github.com/Krishna62186/DSA/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Krishna62186/DSA/tree/master/3921-score-validator) |
 ## Bit Manipulation
 |  |
