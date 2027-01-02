@@ -6,15 +6,15 @@ public:
         int high = nums.size()-1;
 
         while(mid <= high){
-            if(nums[mid] ==  0 ){
+            if(nums[mid] == 0){
                 swap(nums[mid] , nums[low]);
-                mid = mid + 1;
                 low = low + 1;
+                mid = mid + 1;
             }else if(nums[mid] == 1){
                 mid = mid + 1;
             }else{
-                swap(nums[high] , nums[mid]);
-                high = high - 1;
+                swap(nums[mid] , nums[high]);
+                high = high -1;
             }
         }
     }
